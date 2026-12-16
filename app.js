@@ -1,4 +1,4 @@
-// SIMON J.S
+
 let gameSeq=[];
 let userSeq=[];
 let started=false;
